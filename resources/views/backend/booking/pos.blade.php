@@ -8,7 +8,7 @@
             @php
                 $latest = $board->bookings()->latest()->first();
             @endphp
-            <div class="col-md-3">
+            <div class="col-md-6 col-lg-4 col-xl-3 mb-4">
                 <div class="card mb-3 bg-info h-100">
                     <div class="card-header">
                         <div class="card-title">

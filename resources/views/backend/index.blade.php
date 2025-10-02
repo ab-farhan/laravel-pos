@@ -44,9 +44,22 @@
                             <span class="info-box-icon bg-success elevation-1"><i class="fas fa-shopping-cart"></i></span>
 
                             <div class="info-box-content">
-                                <span class="info-box-text">Sale</span>
+                                <span class="info-box-text">Totla Sale</span>
                                 <span class="info-box-number">{{ currency()->symbol ?? '' }}
                                     {{ number_format($bookingTotal, 2, '.', ',') }}</span>
+                            </div>
+                            <!-- /.info-box-content -->
+                        </div>
+                        <!-- /.info-box -->
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-3">
+                        <div class="info-box mb-3">
+                            <span class="info-box-icon bg-info elevation-1"><i class="fas fa-shopping-cart"></i></span>
+
+                            <div class="info-box-content">
+                                <span class="info-box-text"> Today Sale</span>
+                                <span class="info-box-number">{{ currency()->symbol ?? '' }}
+                                    {{ number_format($totalBookingAmounts[0], 2, '.', ',') }}</span>
                             </div>
                             <!-- /.info-box-content -->
                         </div>
@@ -142,10 +155,7 @@
                             <div class="icon">
                                 <i class="ion ion-person-add"></i>
                             </div>
-                            <a {{-- href="{{route('backend.admin.orders.index')}}"  --}} class="small-box-footer">
-                                More info
-                                <i class="fas fa-arrow-circle-right"></i>
-                            </a>
+
                         </div>
                     </div>
                     <!-- ./col -->
